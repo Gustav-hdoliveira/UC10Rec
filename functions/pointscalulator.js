@@ -1,0 +1,2 @@
+let finalscore = 0
+
