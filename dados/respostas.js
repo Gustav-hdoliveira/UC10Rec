@@ -1,4 +1,4 @@
-let perguntas = [
+export let perguntas = [
   {
     pergunta: "Qual é o maior planeta do Sistema Solar?",
     respostas: ["A) Terra", "B) Marte", "C) Júpiter", "D) Saturno"],
